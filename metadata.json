@@ -1,0 +1,6 @@
+{
+  "name": "Smart Attendance Management System (SAMS)",
+  "description": "Scan. Record. Monitor. Manage. Cloud-based student and employee attendance management with QR/barcode ID cards, live camera scanning, real-time analytics, and multi-format reporting.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
